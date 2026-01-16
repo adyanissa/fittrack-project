@@ -1,0 +1,14 @@
+**/__pycache__/
+.idea/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# OS junk
+.DS_Store
+Thumbs.db

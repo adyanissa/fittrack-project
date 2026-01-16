@@ -1,0 +1,9 @@
+Flask 3.1.2
+Flask-SQLAlchemy 3.1.1
+Flask-Migrate 4.1.0
+pydantic 2.12.5
+email-validator 2.3.0
+PyMySQL 1.1.2
+mysql-connector-python 9.5.0
+SQLAlchemy 2.0.45
+Werkzeug 3.1.4
